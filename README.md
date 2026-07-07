@@ -1,4 +1,5 @@
 Sistema de gestión de clientes desarrollado en C# con Windows Forms que permite realizar operaciones CRUD (Crear, Leer, Actualizar, Eliminar)sobre una base de datos de clientes. El proyecto implementa una arquitectura en capas (N-Tier) para garantizar la separación de responsabilidades, mantenibilidad y escalabilidad.
+
 CARACTERÍSTICAS PRINCIPALES
 - Alta de clientes - Registro de nuevos clientes con validación de datos.
 
